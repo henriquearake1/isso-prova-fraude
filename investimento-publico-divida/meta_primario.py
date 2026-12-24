@@ -22,6 +22,7 @@ No fim, o programa ilustra a falta de limite do modelo, apontada por Samuel Pess
 
 É uma simulação sobre outra simulação, e não uma previsão: herda o multiplicador fixo, os juros e a inflação parados e as
 receitas não identificadas do cenário do Tesouro.
+Não inclui o limite de 1,8% da Emenda Constitucional nº 143/2026, publicada depois da nota.
 """
 import csv
 import os
