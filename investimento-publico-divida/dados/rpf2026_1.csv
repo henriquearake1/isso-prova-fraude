@@ -1,0 +1,29 @@
+﻿id;descricao;unidade;arquivo_aba;celulas_2025_a_2030;rotulo_na_fonte;2025;2026;2027;2028;2029;2030;nota
+receita_liquida;Receita liquida do Governo Central;R$ bi correntes;Anexo Estatistico / Tabela 1;C50:H50;3. RECEITA LÍQUIDA (1 - 2);2332,5553;2581,3488;2797,2079;3065,4184;3303,9443;3585,0038;
+receita_liquida_pib;Receita liquida do Governo Central;% do PIB;Anexo Estatistico / Tabela 2;C50:H50;3. RECEITA LÍQUIDA (1 - 2);18,311;18,9111;18,9964;19,365;19,4353;19,6236;
+receitas_adicionais;Receitas adicionais (nao identificadas) necessarias para as metas;R$ bi correntes;Anexo Estatistico / Tabela 1;C40:H40;1.5 - Receitas Adicionais 1/;0;0;29,8547;136,2349;210,7622;300,8299;
+receitas_adicionais_pib;Receitas adicionais (nao identificadas) necessarias para as metas;% do PIB;Anexo Estatistico / Tabela 2;C40:H40;1.5 - Receitas Adicionais 1/;0;0;0,2027;0,8606;1,2398;1,6467;
+despesa_primaria_total;Despesa primaria total do Governo Central;R$ bi correntes;Anexo Estatistico / Tabela 1;C51:H51;4. DESPESA PRIMÁRIA TOTAL 2/;2392,6412;2641,6578;2790,1018;2967,2406;3145,047;3354,5287;
+despesa_primaria_total_pib;Despesa primaria total do Governo Central;% do PIB;Anexo Estatistico / Tabela 2;C51:H51;4. DESPESA PRIMÁRIA TOTAL 2/;18,7827;19,3529;18,9481;18,7448;18,5006;18,362;
+limite_de_gastos;Limite de gastos (LC 200/2023);R$ bi correntes;Anexo Estatistico / Tabela 1;C81:H81;LIMITE DE GASTOS*;2261,4339;2392,6978;2541,051;2688,4447;2839,7033;2998,0168;
+despesa_sujeita_limite;Despesas sujeitas ao limite;R$ bi correntes;Anexo Estatistico / Tabela 1;C82:H82;Despesas sujeitas ao Limite**;2282,3775;2390,54;2570,0454;2727,3332;2868,733;3028,6218;
+despesa_sujeita_limite_pib;Despesas sujeitas ao limite;% do PIB;Anexo Estatistico / Tabela 2;C82:H82;Despesas sujeitas ao Limite**;17,9171;17,5132;17,4537;17,2292;16,8752;16,5781;
+primario_gc_rs;Resultado primario do Governo Central;R$ bi correntes;Anexo Estatistico / Tabela 1;C64:H64;5. RESULTADO PRIMÁRIO GOVERNO CENTRAL (3 - 4);-58,6871;-60,3089;7,1061;98,1778;158,8974;230,4751;
+primario_gc_pib;Resultado primario do Governo Central;% do PIB;Anexo Estatistico / Tabela 2;C64:H64;5. RESULTADO PRIMÁRIO GOVERNO CENTRAL (3 - 4);-0,4607;-0,4418;0,0483;0,6202;0,9347;1,2616;
+primario_spnf_pib;Resultado primario do Setor Publico nao Financeiro;% do PIB;Anexo Estatistico / Tabela 2;C67:H67;8. RESULTADO PRIMÁRIO DO SETOR PÚBLICO NÃO FINANCEIRO (5 + 6 + 7);-0,4319;-0,4027;0,0207;0,5973;0,9108;1,248;
+juros_dbgg;Juros nominais da DBGG;R$ bi correntes;Anexo Estatistico / Tabela 1;C69:H69;10. JUROS DA DÍVIDA BRUTA DO GOVERNO GERAL;1127,7822;1241,9073;1237,1077;1213,85;1218,2437;1232,2063;
+juros_dbgg_pib;Juros nominais da DBGG;% do PIB;Anexo Estatistico / Tabela 2;C69:H69;10. JUROS DA DÍVIDA BRUTA DO GOVERNO GERAL;8,8533;9,0983;8,4014;7,6682;7,1663;6,7449;
+dbgg;Divida Bruta do Governo Geral (dez);R$ bi correntes;Anexo Estatistico / Tabela 1;C72:H72;13. DÍVIDA BRUTA DO GOVERNO GERAL 4/;10017,9191;11398,4771;12654,343;13819,1552;14936,8953;15974,8932;
+dbgg_pib;Divida Bruta do Governo Geral (dez);% do PIB;Anexo Estatistico / Tabela 2;C72:H72;13. DÍVIDA BRUTA DO GOVERNO GERAL 4/;78,6424;83,5059;85,938;87,299;87,8657;87,4434;
+taxa_implicita_dbgg;Taxa implicita nominal da DBGG;% a.a.;Anexo Estatistico / Tabela 1;C86:H86;Dívida bruta do governo geral (% a.a.);11,5977;10,2866;9,1703;8,473;7,9724;7,4237;
+pib_nominal;PIB nominal;R$ bi correntes;Anexo Estatistico / Tabela 3;C9:H9;PIB (R$ bilhões);12738,5656;13649,9128;14724,963;15829,6871;16999,696;18268,8324;
+pib_cresc_real;Crescimento real do PIB;% a.a.;Anexo Estatistico / Tabela 3;C8:H8;Crescimento real do PIB (% a.a.);2,2857;2,2898;2,56;2,56;2,59;2,6617;
+pib_cresc_nominal;Crescimento nominal do PIB;% a.a.;Anexo Estatistico / Tabela 3;C7:H7;Crescimento nominal do PIB (% a.a.);8,1441;7,1542;7,8759;7,5024;7,3912;7,4656;
+deflator_pib;Deflator implicito do PIB;% a.a.;Anexo Estatistico / Tabela 3;C10:H10;Deflator do PIB (% a.a.);5,7274;4,7556;5,1832;4,819;4,68;4,6794;
+ipca;IPCA acumulado no ano;% a.a.;Anexo Estatistico / Tabela 3;C11:H11;IPCA acumulado (% a.a.);4,2643;4,487;3,5038;3,0;3,0;3,0;
+selic_media;Selic media;% a.a.;Anexo Estatistico / Tabela 3;C14:H14;Taxa Selic média (% a.a.);14,3135;13,9835;11,226;9,3703;8,2746;7,2746;
+selic_fim;Selic fim de periodo;% a.a.;Anexo Estatistico / Tabela 3;C15:H15;Selic - final de período (% a.a.);14,9;12,4;10,4114;8,9;7,9;6,9;
+dbgg_pib_cenario_inicial;"DBGG no Cenario Inicial (sem receitas adicionais; com contingenciamento)";% do PIB;Anexo Estatistico / Tabela 5;C6:H6;Dívida Bruta do Governo Geral;78,6424;83,502;86,1272;87,8994;89,2699;89,8901;
+var_real_rla_t1;Variacao real da Receita Liquida Ajustada usada no limite do ano (t-1);% a.a.;Relatorio (PDF) / Tabela 12 - Crescimento do limite de despesa - cenario de referencia;p. 31 (PDF p. 35);Variacao real da receita liquida ajustada (t-1);;6,4;4,1;7,6;5,9;5,4;"Nao consta do anexo em Excel; transcrita do PDF. 2025 nao consta da tabela."
+cresc_real_limite;Crescimento real do limite de despesa (70% da RLA, entre 0,6% e 2,5%);% a.a.;Relatorio (PDF) / Tabela 12;p. 31 (PDF p. 35);Crescimento real do limite de despesa considerando parametros minimo e maximo;;2,5;2,5;2,5;2,5;2,5;"70% x RLA daria 4,5; 2,9; 5,3; 4,2; 3,8 (2026-2030): o teto de 2,5% e que limita."
+taxa_implicita_real_dbgg;Taxa implicita real da DBGG = (1+taxa implicita)/(1+deflator)-1;% a.a.;CALCULO PROPRIO;Tabela 1 C86:H86 e Tabela 3 C10:H10;derivada;5,5523;5,2799;3,7906;3,486;3,1452;2,6216;"Nao publicada pelo Tesouro; deflacionada pelo deflator do PIB, como na NPE 93."

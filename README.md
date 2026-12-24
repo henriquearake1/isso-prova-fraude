@@ -9,6 +9,14 @@ Aqui ficam o código e os dados de cada episódio, para qualquer pessoa refazer 
 | #1 · A simulação de Monte Carlo do Tarcísio | [`01-monte-carlo-tarcisio`](01-monte-carlo-tarcisio) |
 | #2 · A Lei de Benford nas notas do cotão | [`02-benford-cotao`](02-benford-cotao) |
 
+## Fora da série
+
+| Tema | Pasta |
+|---|---|
+| Investir mais faz a dívida cair? As contas do vídeo de 22/12/2026 e do artigo do Substack | [`investimento-publico-divida`](investimento-publico-divida) |
+
+Essa pasta não trata de fraude. Ela está aqui porque é neste repositório que eu publico o código dos meus vídeos.
+
 ## Como rodar
 
 É preciso ter Python 3 e os pacotes `numpy`, `pandas` e `scipy`:
