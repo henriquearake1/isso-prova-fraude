@@ -77,6 +77,10 @@ teto 4% m=2.0 contida  extra 2027-30: R$ 172.4 bi | 2027: dív -0.20 prim -0.15 
 teto 4% m=1.0 nota     extra 2027-30: R$ 335.9 bi | 2027: dív +0.00 prim -0.18 2028: dív +0.17 prim -0.40* 2029: dív +0.57 prim -0.62* 2030: dív +1.19 prim -0.85*
 teto 4% m=1.0 50%      extra 2027-30: R$ 306.0 bi | 2027: dív +0.00 prim -0.18 2028: dív +0.17 prim -0.40* 2029: dív +0.57 prim -0.62* 2030: dív +1.20 prim -0.67*
 teto 4% m=1.0 contida  extra 2027-30: R$ 149.4 bi | 2027: dív +0.00 prim -0.18 2028: dív +0.18 prim -0.25 2029: dív +0.43 prim -0.25 2030: dív +0.68 prim -0.25
+o 'terceiro cenário' de Samuel Pessôa (teto de 4%, m=2.4, investimento extra multiplicado, em 2030):
+   x1: dívida -0.48 contra o Tesouro; primário de +0.61% do PIB
+   x2: dívida -0.93 contra o Tesouro; primário de -0.02% do PIB
+   x5: dívida -2.19 contra o Tesouro; primário de -1.74% do PIB
 
 === Convenção 'arake' ===
 teto 3% m=2.4 nota     extra 2027-30: R$ 120.6 bi | 2027: dív -0.11 prim -0.06 2028: dív -0.18 prim -0.12 2029: dív -0.18 prim -0.18 2030: dív -0.12 prim -0.24
@@ -97,6 +101,10 @@ teto 4% m=2.0 contida  extra 2027-30: R$ 169.5 bi | 2027: dív -0.19 prim -0.15 
 teto 4% m=1.0 nota     extra 2027-30: R$ 335.4 bi | 2027: dív +0.00 prim -0.18 2028: dív +0.18 prim -0.40* 2029: dív +0.58 prim -0.63* 2030: dív +1.21 prim -0.86*
 teto 4% m=1.0 50%      extra 2027-30: R$ 302.1 bi | 2027: dív +0.00 prim -0.18 2028: dív +0.18 prim -0.40* 2029: dív +0.58 prim -0.63* 2030: dív +1.21 prim -0.66*
 teto 4% m=1.0 contida  extra 2027-30: R$ 148.4 bi | 2027: dív +0.00 prim -0.18 2028: dív +0.18 prim -0.25 2029: dív +0.43 prim -0.25 2030: dív +0.68 prim -0.25
+o 'terceiro cenário' de Samuel Pessôa (teto de 4%, m=2.4, investimento extra multiplicado, em 2030):
+   x1: dívida -0.40 contra o Tesouro; primário de +0.58% do PIB
+   x2: dívida -0.79 contra o Tesouro; primário de -0.06% do PIB
+   x5: dívida -1.84 contra o Tesouro; primário de -1.84% do PIB
 
 (*) primário abaixo do piso da banda: meta descumprida. 'dív' e 'prim': diferença para o Tesouro, em pontos do PIB.
 

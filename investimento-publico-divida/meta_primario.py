@@ -18,6 +18,8 @@ Cada conta roda em duas convenções, porque a nota não informa todas:
             Copyright (c) 2026 Victor Rangel): deflatores arredondados, IPCA na despesa e na receita, juros do ano sobre a
             dívida do ano anterior e receita extra no cálculo do limite. Reproduz a nota com erro máximo de 0,017 ponto.
 
+No fim, o programa ilustra a falta de limite do modelo, apontada por Samuel Pessôa: multiplica o investimento extra por 2 e por 5.
+
 É uma simulação sobre outra simulação, e não uma previsão: herda o multiplicador fixo, os juros e a inflação parados e as
 receitas não identificadas do cenário do Tesouro.
 """
@@ -72,8 +74,9 @@ def prepara(d, conv):
                 S=d["sujeita" if conv == "rangel" else "limite"][2026] / Pi[2026], conv=conv)
 
 
-def simula(B, teto, m, regra="nota", eps=1.0, lam=0.7):
-    """regra: 'nota', '50%' ou 'contida'. Devolve, por ano, a dívida, a diferença para o Tesouro, o primário etc."""
+def simula(B, teto, m, regra="nota", escala=1.0, eps=1.0, lam=0.7):
+    """regra: 'nota', '50%' ou 'contida'; escala multiplica o investimento extra. Devolve, por ano, a dívida, a diferença
+    para o Tesouro, o primário etc."""
     Y, T, p, b0, r = B["Y"], B["T"], B["p"], B["b"], B["r"]
     base = lim = B["S"]
     b, ant = b0[2026], Y[2026]
@@ -86,7 +89,7 @@ def simula(B, teto, m, regra="nota", eps=1.0, lam=0.7):
         cresce = min(max(proporcao * rla, 0.006), teto / 100)
         base *= 1 + min(max(0.7 * RLA[a] / 100, 0.006), 0.025)
         lim *= 1 + cresce
-        extra = lim - base
+        extra = escala * (lim - base)
 
         def primario(x):
             dY = m * x
@@ -128,6 +131,10 @@ if __name__ == "__main__":
                     for a, v in o.items():
                         linhas.append([conv, teto, m, regra, a] + [round(v[k], 4) for k in
                                       ("divida", "dif", "primario", "dif_primario", "extra", "extra_pib", "limite")] + [int(v["cumpriu"])])
+        print("o 'terceiro cenário' de Samuel Pessôa (teto de 4%, m=2.4, investimento extra multiplicado, em 2030):")
+        for e in (1, 2, 5):
+            v = simula(B, 4, 2.4, escala=e)[2030]
+            print(f"   x{e}: dívida {v['dif']:+.2f} contra o Tesouro; primário de {v['primario']:+.2f}% do PIB")
     print("\n(*) primário abaixo do piso da banda: meta descumprida. 'dív' e 'prim': diferença para o Tesouro, em pontos do PIB.")
     with open(os.path.join(AQUI, "resultados_meta.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
